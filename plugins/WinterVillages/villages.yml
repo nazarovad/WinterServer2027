@@ -1,0 +1,28 @@
+villages:
+  afab5dab-f63a-379b-9c72-a1b01b327787:
+    name: Деревня Zon4k
+    world: 41ef0ff8-4b43-41d9-b2fe-1e5b8ade2297
+    chunks:
+    - z: -3
+      x: -4
+    - z: -3
+      x: -3
+    - z: -4
+      x: -3
+    - z: -5
+      x: -3
+    - z: -6
+      x: -3
+    - z: -7
+      x: -3
+    - z: -8
+      x: -3
+    - z: -4
+      x: -4
+    - z: -5
+      x: -4
+    color: red
+    experience: 50
+    residents:
+    - 3c2a0364-a26f-43e5-bace-0fdd1ea45573
+    - 0db8a8a2-d27f-4b3c-8b9b-16a556ae5131

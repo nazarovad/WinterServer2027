@@ -1,0 +1,52 @@
+{
+  "stats": {
+    "minecraft:picked_up": {
+      "minecraft:cactus_flower": 2,
+      "minecraft:coal": 1,
+      "minecraft:wither_rose": 1,
+      "minecraft:sand": 1
+    },
+    "minecraft:killed": {
+      "minecraft:wither": 1,
+      "minecraft:villager": 9,
+      "minecraft:spider": 1
+    },
+    "minecraft:dropped": {
+      "minecraft:cactus_flower": 2,
+      "minecraft:coal": 1
+    },
+    "minecraft:crafted": {
+      "minecraft:coal": 20
+    },
+    "minecraft:used": {
+      "minecraft:soul_sand": 7,
+      "minecraft:villager_spawn_egg": 11,
+      "minecraft:red_bed": 7,
+      "minecraft:netherite_sword": 85,
+      "minecraft:wither_skeleton_skull": 3,
+      "minecraft:fletching_table": 12
+    },
+    "minecraft:custom": {
+      "minecraft:traded_with_villager": 5,
+      "minecraft:talked_to_villager": 66,
+      "minecraft:time_since_rest": 311201,
+      "minecraft:walk_one_cm": 156038,
+      "minecraft:leave_game": 18,
+      "minecraft:mob_kills": 11,
+      "minecraft:walk_under_water_one_cm": 457,
+      "minecraft:damage_dealt": 5649,
+      "minecraft:play_time": 311201,
+      "minecraft:jump": 933,
+      "minecraft:time_since_death": 311201,
+      "minecraft:drop": 3,
+      "minecraft:sprint_one_cm": 175310,
+      "minecraft:fall_one_cm": 225,
+      "minecraft:total_world_time": 311201,
+      "minecraft:fly_one_cm": 485215,
+      "minecraft:walk_on_water_one_cm": 759,
+      "minecraft:crouch_one_cm": 1197,
+      "minecraft:sneak_time": 1121
+    }
+  },
+  "DataVersion": 5023
+}
