@@ -1,0 +1,20 @@
+name: WinterVillages
+version: '0.1.0'
+main: ru.winterserver2027.villages.WinterVillagePlugin
+api-version: '26.3'
+description: Разметка поселений зимнего спешла и карта JourneyMap
+softdepend: [journeymap]
+commands:
+  village:
+    description: Управление своей деревней
+    usage: /village [info|name|color|delete|level|borders|quest]
+  color:
+    description: Выбор цвета своей деревни на карте
+    usage: /color [цвет]
+permissions:
+  wintervillages.admin.level:
+    description: Назначение уровня своей деревне
+    default: op
+  wintervillages.admin.quest:
+    description: Восстановление поручений жителей
+    default: op
